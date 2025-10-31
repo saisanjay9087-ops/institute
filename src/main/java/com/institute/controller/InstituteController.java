@@ -42,4 +42,8 @@ public class InstituteController {
 		
 
 	}
+	@GetMapping("/sanjay")
+	public String getName() {
+		return "sucesss";
+	}
 }
